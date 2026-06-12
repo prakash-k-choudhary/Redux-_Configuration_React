@@ -1,16 +1,30 @@
-# React + Vite
+# Redux Configuration in React (Vite + Tailwind CSS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A minimal, high-performance starter template demonstrating the foundational configuration of **Redux Toolkit** and **Tailwind CSS** inside a **React** application built with **Vite**. 
 
-Currently, two official plugins are available:
+This project implements a clean architecture pattern for global state management featuring a simple global counter slice.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+*   **⚡ React + Vite:** Fast Hot Module Replacement (HMR) and optimized build setup.
+*   **📦 Redux Toolkit:** Clean global state management utilizing modern slice and hook patterns (`useSelector`, `useDispatch`).
+*   **🎨 Tailwind CSS:** Utility-first CSS framework configured for modern UI design.
+*   **🧹 ESLint Integration:** Pre-configured linting rules for maintaining code quality.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Project Structure
+
+The project decouples global state configuration from components to maintain scalability:
+
+```text
+├── public/
+├── redux/
+│   ├── features/
+│   │   └── counterSlice.js    # Defines initial state, Redux actions, and reducers
+│   └── store.js               # Global Redux store configuration
+├── src/
+│   ├── App.jsx                # Main application view consuming the Redux state
+│   ├── main.jsx               # Entry point setting up the Red
